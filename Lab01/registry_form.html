@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course registration</title>
+</head>
+<body>
+    <h1>Submit Form</h1>
+    <form action="#" method="post">
+    <fieldset>
+        <legend>Personal Information</legend>
+    
+    <label class="name" for="name">Name:
+        <input type="text" 
+        name="name" 
+        id="name" 
+        required>
+    </label>
+    <br>
+
+    <label class="email" for="email">Email:
+        <input 
+        type="email" 
+        name="email" 
+        id="email" 
+        required>
+    </label>
+    <br>
+
+    <label class="phone" for="phone">Phone Number (With +380):
+        <input 
+        type="phone" 
+        name="phone" 
+        id="phone" 
+        required 
+        pattern="\+380[0-9]{9}">
+    </label>
+
+    <br>
+        <label class="birth_date" for="birth_date">Birth Date:
+        <input 
+        type="date" 
+        name="birth_date" 
+        id="birth_date" 
+        required>
+    </label>
+    <br>
+
+    <label id="course" class="Specialty" for="course">Specialty:
+        <select name="course" id="course" required>
+            <option value="">Select Specialty</option>
+            <option value="python">Python</option>
+            <option value="javascript">JavaScript</option>
+            <option value="java">Java</option>
+        </select>
+    </label>
+    <br>
+
+    </fieldset>
+    <fieldset>
+        <legend>Security Information</legend>
+    <label class="password" for="password">Password:
+        <input 
+        type="password" 
+        name="password" 
+        id="password" 
+        minlength="8" 
+        required>
+    </label>
+    <br>
+    <label class="confirm_password" for="confirm_password">Confirm Password:
+        <input 
+        type="password" 
+        name="confirm_password" 
+        id="confirm_password" 
+        minlength="8" 
+        required>
+    </label>
+    <br>
+    </fieldset>
+    <label class="terms" for="terms">
+        <input 
+        type="checkbox" 
+        name="terms" 
+        id="terms" 
+        required> I agree to the terms and conditions
+    </label>
+    <br>
+    <button type="submit">Submit</button>
+    </form>
+    <footer>
+    <p>&copy; 2026 Course Registration. All rights reserved.</p>
+    </footer>
+</body>
+</html>
